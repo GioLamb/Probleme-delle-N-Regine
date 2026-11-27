@@ -51,7 +51,7 @@ Il programma gestisce lo stato attraverso una matrice bidimensionale (`SCACCHIER
    [1, 0, 0, 0]
    [0, 0, 1, 0]
    ```
-   *(Nota: l'esempio sopra mostra una configurazione valida generale per $N=4$; lo script restituirà la prima soluzione trovata partendo dalla cella `(0, 0)`).*
+   *(Nota: l'esempio sopra mostra una configurazione valida generale per N=4; lo script restituirà la prima soluzione trovata partendo dalla cella `(0, 0)`).*
 
 ## Struttura delle funzioni
 
